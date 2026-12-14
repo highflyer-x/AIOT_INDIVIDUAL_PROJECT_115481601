@@ -1,0 +1,8 @@
+Statistics 101 - Week 6 Lecture Notes
+
+Topic: Hypothesis testing
+- Null vs alternative hypothesis
+- p-values and the significance level (alpha = 0.05)
+- Type I and Type II errors
+
+Exam tip: practise questions 4-9 from chapter 8.

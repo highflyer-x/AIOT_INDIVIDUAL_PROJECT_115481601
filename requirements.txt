@@ -1,0 +1,3 @@
+# Runtime dependency. Everything else comes from the Python standard library
+# (Tkinter for the window, urllib for AI requests, hashlib for duplicates).
+pypdf>=4.0
